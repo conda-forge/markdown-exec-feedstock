@@ -1,5 +1,5 @@
 context:
-  version: "1.12.5"
+  version: "1.14.1"
 
 package:
   name: markdown-exec
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/m/markdown-exec/markdown_exec-${{ version }}.tar.gz
-    sha256: f1546befc436da8bd5aacf82ce241fbee40611c7251a3e71d3280aba23b1403d
+    sha256: 72fe4f689dd353edebb620d8bbd57089cb511e7a0595bea36920a9647f8aa55e
 
 build:
   number: 0
